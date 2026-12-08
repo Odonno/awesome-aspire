@@ -173,6 +173,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [Dapr](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Dapr/) - An Aspire hosting integration for Dapr.
 - [DevTunnels](https://www.nuget.org/packages/Aspire.Hosting.DevTunnels/) - Provides extension methods and resource definitions for an Aspire AppHost to expose local application endpoints publicly via a secure dev tunnel.
 - [Docker](https://www.nuget.org/packages/Aspire.Hosting.Docker/) - Provides publishing extensions to Aspire for Docker Compose.
+- [Dokploy](https://www.nuget.org/packages/CosmicChimps.Aspire.Hosting.Dokploy/) - Deploys an Aspire app to a self-hosted Dokploy with `aspire deploy`, creating each service as a Dokploy application or managed database (PostgreSQL, Redis, MySQL, MariaDB, MongoDB).
 - [ngrok](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Ngrok/) - Provides extension methods and resource definitions for an Aspire AppHost to configure a ngrok container.
 - [Orleans](https://www.nuget.org/packages/Aspire.Hosting.Orleans) - Provides extension methods and resource definitions for an Aspire AppHost to configure an Orleans cluster.
 - [YARP](https://www.nuget.org/packages/Aspire.Hosting.Yarp/) - The Aspire YARP integration enables you to create containerized YARP reverse proxy instances with programmatic configuration or external configuration files.
