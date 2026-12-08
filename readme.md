@@ -1,6 +1,10 @@
 # Awesome Aspire [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<!--lint disable double-link-->
+
 [<img src="aspire-logo-256.svg" align="right" width="100">](https://github.com/dotnet/aspire)
+
+<!--lint enable double-link-->
 
 Aspire provides tools, templates, and packages for building observable, production-ready distributed apps. Aspire gives you a unified toolchain: launch and debug your entire app locally with one command, then deploy anywhere—Kubernetes, the cloud, or your own servers—using the same composition.
 
@@ -36,7 +40,9 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 
 ## General
 
-- [dotnet/aspire](https://github.com/dotnet/aspire) - Main GitHub repository of the Aspire project.
+<!--lint disable double-link-->
+
+- [dotnet/aspire](https://github.com/dotnet/aspire) - Main GitHub repository of the Aspire project. <!--lint enable double-link-->
 - [Aspire Community Toolkit](https://github.com/CommunityToolkit/Aspire) - A GitHub repository for community contributors to add integrations for Aspire.
 - [Aspire Roadmap (2025 → 2026)](https://github.com/dotnet/aspire/discussions/10644) - The current .NET Aspire Roadmap, going from 2025 to 2026.
 - [Welcome to Aspire](https://www.youtube.com/watch?v=UYH97nPLWrM&list=PLdo4fOcmZ0oUfIayQMrRqaSL55Rkck-GD) - A YouTube videos playlist to welcome developers into Aspire.
