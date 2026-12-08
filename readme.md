@@ -170,6 +170,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 ### Tools
 
 - [Azure Data API builder](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Azure.DataApiBuilder/) - A hosting integration for the Azure Data API builder.
+- [Caravana](https://www.nuget.org/packages/CosmicChimps.Aspire.Hosting.Caravana/) - Deploys an Aspire AppHost to [Caravana](https://github.com/Cosmic-Chimps/caravana), a self-hosted PaaS on Nomad, with `aspire deploy`: as one app or one app per resource, with secrets, volumes, domains, health checks and backups.
 - [Dapr](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Dapr/) - An Aspire hosting integration for Dapr.
 - [DevTunnels](https://www.nuget.org/packages/Aspire.Hosting.DevTunnels/) - Provides extension methods and resource definitions for an Aspire AppHost to expose local application endpoints publicly via a secure dev tunnel.
 - [Docker](https://www.nuget.org/packages/Aspire.Hosting.Docker/) - Provides publishing extensions to Aspire for Docker Compose.
