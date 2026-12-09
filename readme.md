@@ -2,7 +2,7 @@
 
 <!--lint disable double-link-->
 
-[<img src="aspire-logo-256.svg" align="right" width="100">](https://github.com/dotnet/aspire)
+[<img src="aspire-logo-256.svg" align="right" width="100">](https://github.com/microsoft/aspire)
 
 <!--lint enable double-link-->
 
@@ -43,9 +43,9 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 
 <!--lint disable double-link-->
 
-- [dotnet/aspire](https://github.com/dotnet/aspire) - Main GitHub repository of the Aspire project. <!--lint enable double-link-->
+- [microsoft/aspire](https://github.com/microsoft/aspire) - Main GitHub repository of the Aspire project. <!--lint enable double-link-->
 - [Aspire Community Toolkit](https://github.com/CommunityToolkit/Aspire) - A GitHub repository for community contributors to add integrations for Aspire.
-- [Aspire Roadmap (2025 → 2026)](https://github.com/dotnet/aspire/discussions/10644) - The current .NET Aspire Roadmap, going from 2025 to 2026.
+- [Aspire Roadmap (2025 → 2026)](https://github.com/microsoft/aspire/discussions/10644) - The current .NET Aspire Roadmap, going from 2025 to 2026.
 - [Welcome to Aspire](https://www.youtube.com/watch?v=UYH97nPLWrM&list=PLdo4fOcmZ0oUfIayQMrRqaSL55Rkck-GD) - A YouTube videos playlist to welcome developers into Aspire.
 - [aspire.dev](https://aspire.dev/) - The official website of the Aspire project.
 
@@ -150,7 +150,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 ### Programming languages
 
 - [Bun](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Bun) - A hosting integration for the Bun apps.
-- [Dart](https://github.com/dovijoel/DebuggingMadeJoyful.Aspire.Hosting.Dart) - A hosting integration for Flutter and Dart applications.
+- [Dart](https://www.nuget.org/packages/DebuggingMadeJoyful.Aspire.Hosting.Dart) - A hosting integration for Flutter and Dart applications.
 - [Deno](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Deno) - A hosting integration for the Deno apps.
 - [Golang](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Golang) - A hosting integration Golang apps.
 - [Java](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Java) - An integration for running Java code in Aspire either using the local JDK or using a container.
@@ -191,7 +191,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 
 ## Sample Projects
 
-- [aspire-samples](https://github.com/dotnet/aspire-samples) - Official repository of samples for Aspire.
+- [aspire-samples](https://github.com/microsoft/aspire-samples) - Official repository of samples for Aspire.
 - [eShop](https://github.com/dotnet/eShop) - An official repository that demonstrates a complete .NET application implementing an eCommerce site.
 - [net-aspire-app](https://github.com/leventozz/net-aspire-app) - A basic project with a web frontend, a .NET Core Web API and a Redis cache.
 - [PizzaShop](https://github.com/iancooper/PizzaShop) - An example of a messaging pipeline, using Azure Service Bus and Kafka.
@@ -220,4 +220,3 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 ## Community
 
 - [Discord](https://aka.ms/aspire-discord) - The official Aspire Discord server.
-- [aspireify.net](https://aspireify.net/) - A blog regarding Aspire - News, Samples and Tutorials.
