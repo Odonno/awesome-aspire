@@ -53,8 +53,8 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 
 ### AI
 
-- [AI Foundry](https://www.nuget.org/packages/Aspire.Hosting.Azure.AIFoundry) - Provides extension methods and resource definitions for a Aspire AppHost to configure Azure AI Foundry.
-- [Azure AI Inference](https://www.nuget.org/packages/Aspire.Azure.AI.Inference) - A client integration for connecting to Azure AI Foundry and GitHub Models.
+- [Microsoft Foundry](https://www.nuget.org/packages/Aspire.Hosting.Foundry) - Provides extension methods and resource definitions for an Aspire AppHost to configure Microsoft Foundry resources.
+- [Azure AI Inference](https://www.nuget.org/packages/Aspire.Azure.AI.Extensions.OpenAI) - A client integration for connecting to OpenAI-compatible model endpoints.
 - [GitHub Models](https://www.nuget.org/packages/Aspire.Hosting.GitHub.Models/) - The Aspire GitHub Models integration, provides access to various AI models including OpenAI's GPT models, DeepSeek, Microsoft's Phi models, and other leading AI models, all accessible through GitHub's infrastructure.
 - [Ollama](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Ollama/) - An Aspire hosting integration leveraging the Ollama container with support for downloading a model on startup, with [client](https://www.nuget.org/packages/CommunityToolkit.Aspire.OllamaSharp/) integration.
 - [Open AI](https://www.nuget.org/packages/Aspire.Hosting.OpenAI) - Provides extension methods and resource definitions for a Aspire AppHost to configure OpenAI resources and models.
@@ -69,7 +69,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 
 ### Azure
 
-- [Azure AI OpenAI](https://www.nuget.org/packages/Aspire.Hosting.Azure.CognitiveServices) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure OpenAI, with [client](https://www.nuget.org/packages/Aspire.Azure.AI.OpenAI) integration.
+- [Azure AI OpenAI](https://www.nuget.org/packages/Aspire.Hosting.Azure.CognitiveServices) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure OpenAI, with [client](https://www.nuget.org/packages/Aspire.Azure.AI.Extensions.OpenAI) integration.
 - [Azure AI Search](https://www.nuget.org/packages/Aspire.Hosting.Azure.Search) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure AI Search Service, with [client](https://www.nuget.org/packages/Aspire.Azure.Search.Documents) integration.
 - [Azure App Configuration](https://www.nuget.org/packages/Aspire.Hosting.Azure.AppConfiguration) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure App Configuration.
 - [Azure Application Insights](https://www.nuget.org/packages/Aspire.Hosting.Azure.ApplicationInsights) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure Application Insights.
@@ -97,9 +97,9 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 ### Databases
 
 - [Apache Solr](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Solr/) - An Aspire hosting integration for Apache Solr.
-- [ClickHouse](https://www.nuget.org/packages/ClickHouse.Hosting/) - Provides extension methods and resource definitions for an Aspire AppHost to configure a ClickHouse resource.
+- [ClickHouse](https://www.nuget.org/packages/Aspire.Hosting.ClickHouse/) - Provides extension methods and resource definitions for an Aspire AppHost to configure ClickHouse resources.
 - [Elasticsearch](https://www.nuget.org/packages/Aspire.Hosting.Elasticsearch/) - An Aspire hosting integration for Elasticsearch, with [client](https://www.nuget.org/packages/Aspire.Elastic.Clients.Elasticsearch/) integration.
-- [EventStore](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.EventStore/) - An Aspire hosting integration leveraging the EventStore container, with [client](https://www.nuget.org/packages/CommunityToolkit.Aspire.EventStore/) integration.
+- [KurrentDB](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.KurrentDB/) - An Aspire hosting integration leveraging the KurrentDB container, with [client](https://www.nuget.org/packages/CommunityToolkit.Aspire.KurrentDB/) integration.
 - [Meilisearch](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Meilisearch/) - An Aspire hosting integration leveraging the Meilisearch container, with [client](https://www.nuget.org/packages/CommunityToolkit.Aspire.Meilisearch/) integration.
 - [Milvus](https://www.nuget.org/packages/Aspire.Hosting.Milvus/) - An Aspire hosting integration for Milvus, with [client](https://www.nuget.org/packages/Aspire.Milvus.Client/) integration.
 - [MongoDB](https://www.nuget.org/packages/Aspire.Hosting.MongoDB/) - An Aspire hosting integration for MongoDB, with [client](https://www.nuget.org/packages/Aspire.MongoDB.Driver/) integration.
@@ -149,16 +149,14 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 
 ### Programming languages
 
-- [Bun](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Bun) - A hosting integration for the Bun apps.
 - [Dart](https://www.nuget.org/packages/DebuggingMadeJoyful.Aspire.Hosting.Dart) - A hosting integration for Flutter and Dart applications.
 - [Deno](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Deno) - A hosting integration for the Deno apps.
-- [Golang](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Golang) - A hosting integration Golang apps.
-- [Java](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Java) - An integration for running Java code in Aspire either using the local JDK or using a container.
-- [Node.js](https://www.nuget.org/packages/Aspire.Hosting.NodeJs) - Provides extension methods and resource definitions for an Aspire AppHost to configure a Node.js project.
-- [Node.js extensions](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.NodeJS.Extensions) - An integration that contains some additional extensions for running Node.js applications.
+- [Go](https://www.nuget.org/packages/Aspire.Hosting.Go) - A hosting integration for Go applications.
+- [Java](https://www.nuget.org/packages/Aspire.Hosting.Java) - An integration for running Java code in Aspire either using the local JDK or using a container.
+- [JavaScript](https://www.nuget.org/packages/Aspire.Hosting.JavaScript) - Provides extension methods and resource definitions for an Aspire AppHost to configure JavaScript and TypeScript applications, including Node.js, Vite, Next.js, and Bun.
+- [JavaScript extensions](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.JavaScript.Extensions) - Additional extensions for running Nx and Turborepo monorepo applications.
 - [Python](https://www.nuget.org/packages/Aspire.Hosting.Python) - Support of Python for Aspire.
-- [Python extensions](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Python.Extensions) - An integration that contains some additional extensions for running python applications.
-- [Rust](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Rust) - A hosting integration for the Rust apps.
+- [Rust](https://www.nuget.org/packages/Aspire.Hosting.Rust) - A hosting integration for Rust applications.
 
 ### Queue and Messaging
 
