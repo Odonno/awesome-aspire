@@ -197,7 +197,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 
 ### Storage
 
-- [MinIO](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Minio/) - An Aspire hosting integration to setup a MinIO S3 storage, with [client](https://www.nuget.org/packages/CommunityToolkit.Aspire.Minio.Client/) integration.
+- [RustFS](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.RustFs/) - An Aspire hosting integration for the RustFS S3-compatible object store.
 
 ### Testing
 
