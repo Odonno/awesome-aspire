@@ -159,8 +159,10 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 
 ### Mail
 
-- [Papercut SMTP](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.PapercutSmtp) - An Aspire component leveraging Papercut SMTP container.
+- [Listmonk](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Listmonk) - An Aspire hosting integration for Listmonk.
 - [MailPit](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.MailPit/) - An Aspire integration leveraging the MailPit container.
+- [Papercut SMTP](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.PapercutSmtp) - An Aspire component leveraging Papercut SMTP container.
+- [Posta](https://www.nuget.org/packages/CommunityToolkit.Aspire.Posta) - An Aspire client integration for the Posta email delivery platform.
 
 ### Observability
 
