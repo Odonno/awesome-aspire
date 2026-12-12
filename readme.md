@@ -69,6 +69,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [Azure Data API Builder](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Azure.DataApiBuilder/) - A hosting integration for Azure Data API Builder.
 - [Dapr](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Dapr/) - An Aspire hosting integration for Dapr.
 - [MCP Inspector](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.McpInspector/) - An Aspire hosting integration for the Model Context Protocol Inspector.
+- [Scalar.Aspire](https://www.nuget.org/packages/Scalar.Aspire) - Automatically discovers Aspire services and creates a unified interactive API reference from their OpenAPI documents.
 
 ### AWS
 
