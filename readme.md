@@ -188,14 +188,14 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 ### Programming languages
 
 - [.NET](https://www.nuget.org/packages/Aspire.Hosting.Dotnet) - A hosting integration for C# and .NET applications.
-- [Blazor](https://www.nuget.org/packages/Aspire.Hosting.Blazor) - Blazor WebAssembly hosting support for Aspire.
+- [Blazor](https://www.nuget.org/packages/Aspire.Hosting.Blazor) - WebAssembly hosting support for Blazor applications.
 - [Dart](https://www.nuget.org/packages/DebuggingMadeJoyful.Aspire.Hosting.Dart) - A hosting integration for Flutter and Dart applications.
 - [Deno](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Deno) - A hosting integration for the Deno apps.
 - [Go](https://www.nuget.org/packages/Aspire.Hosting.Go) - A hosting integration for Go applications.
 - [Java](https://www.nuget.org/packages/Aspire.Hosting.Java) - An integration for running Java code in Aspire either using the local JDK or using a container.
 - [JavaScript](https://www.nuget.org/packages/Aspire.Hosting.JavaScript) - Provides extension methods and resource definitions for an Aspire AppHost to configure JavaScript and TypeScript applications, including Node.js, Vite, Next.js, and Bun.
 - [JavaScript extensions](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.JavaScript.Extensions) - Additional extensions for running Nx, Turborepo and Vite+ monorepo applications.
-- [.NET MAUI](https://www.nuget.org/packages/Aspire.Hosting.Maui) - .NET MAUI integration for local Aspire development.
+- [.NET MAUI](https://www.nuget.org/packages/Aspire.Hosting.Maui) - Hosting support for locally developing mobile and desktop applications with Aspire.
 - [Perl](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Perl) - A hosting integration for Perl applications.
 - [Python](https://www.nuget.org/packages/Aspire.Hosting.Python) - Support of Python for Aspire.
 - [Rust](https://www.nuget.org/packages/Aspire.Hosting.Rust) - A hosting integration for Rust applications.
