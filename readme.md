@@ -183,6 +183,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 ### Programming languages
 
 - [.NET](https://www.nuget.org/packages/Aspire.Hosting.Dotnet) - A hosting integration for C# and .NET applications.
+- [Blazor](https://www.nuget.org/packages/Aspire.Hosting.Blazor) - Blazor WebAssembly hosting support for Aspire.
 - [Dart](https://www.nuget.org/packages/DebuggingMadeJoyful.Aspire.Hosting.Dart) - A hosting integration for Flutter and Dart applications.
 - [Deno](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Deno) - A hosting integration for the Deno apps.
 - [Go](https://www.nuget.org/packages/Aspire.Hosting.Go) - A hosting integration for Go applications.
