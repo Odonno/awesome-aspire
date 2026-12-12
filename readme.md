@@ -175,7 +175,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [Go](https://www.nuget.org/packages/Aspire.Hosting.Go) - A hosting integration for Go applications.
 - [Java](https://www.nuget.org/packages/Aspire.Hosting.Java) - An integration for running Java code in Aspire either using the local JDK or using a container.
 - [JavaScript](https://www.nuget.org/packages/Aspire.Hosting.JavaScript) - Provides extension methods and resource definitions for an Aspire AppHost to configure JavaScript and TypeScript applications, including Node.js, Vite, Next.js, and Bun.
-- [JavaScript extensions](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.JavaScript.Extensions) - Additional extensions for running Nx and Turborepo monorepo applications.
+- [JavaScript extensions](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.JavaScript.Extensions) - Additional extensions for running Nx, Turborepo and Vite+ monorepo applications.
 - [Python](https://www.nuget.org/packages/Aspire.Hosting.Python) - Support of Python for Aspire.
 - [Rust](https://www.nuget.org/packages/Aspire.Hosting.Rust) - A hosting integration for Rust applications.
 
