@@ -48,9 +48,10 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 
 - [microsoft/aspire](https://github.com/microsoft/aspire) - Main GitHub repository of the Aspire project. <!--lint enable double-link-->
 - [Aspire Community Toolkit](https://github.com/CommunityToolkit/Aspire) - A GitHub repository for community contributors to add integrations for Aspire.
-- [Aspire Roadmap (2025 → 2026)](https://github.com/microsoft/aspire/discussions/10644) - The current .NET Aspire Roadmap, going from 2025 to 2026.
+- [Aspire Roadmap (2025 → 2026)](https://github.com/microsoft/aspire/discussions/10644) - Roadmap discussion for 2025–2026; directional and subject to change.
 - [Welcome to Aspire](https://www.youtube.com/watch?v=UYH97nPLWrM&list=PLdo4fOcmZ0oUfIayQMrRqaSL55Rkck-GD) - A YouTube videos playlist to welcome developers into Aspire.
 - [aspire.dev](https://aspire.dev/) - The official website of the Aspire project.
+- [Aspire releases](https://github.com/microsoft/aspire/releases) - Official release notes for current and previous Aspire versions.
 
 ## Integrations
 
@@ -228,7 +229,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 ## Videos
 
 - [Aspire channel](https://www.youtube.com/@aspiredotdev) - The official YouTube channel for Aspire.
-- [Aspire for Beginners - Full Series](https://www.youtube.com/watch?v=4ixWtXK7KzY) - A 1h30 video to fully dive into Aspire.
+- [.NET Aspire for Beginners - Full Series (2024)](https://www.youtube.com/watch?v=4ixWtXK7KzY) - A 1h30 introductory series published in November 2024; some details may reflect older Aspire versions.
 - [Aspire Playlist](https://www.youtube.com/playlist?list=PLdo4fOcmZ0oWTWWbWXqhn2w8NM3sQ_qDz) - A YouTube Playlist that contains dozens of videos regarding Aspire.
 - [AspiriFridays](https://www.youtube.com/playlist?list=PLdo4fOcmZ0oUaQPBuCHVscl4OC7E6EMTn) - A YouTube Playlist that contains videos of projects converted to Aspire, on fridays.
 - [Custom Tracing with Aspire](https://www.youtube.com/watch?v=vnQg0I5PAUA) - This video talk about adding custom tracing to your application and how it appears on the Aspire dashboard.
@@ -237,8 +238,8 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [Adding Custom Commands to the Dashboard](https://www.youtube.com/watch?v=idXn50wKqhY) - This video demonstrates how to add custom commands that allow you to perform tasks directly from the Aspire dashboard.
 - [How to run a custom container images in Aspire projects](https://www.youtube.com/watch?v=-6-g5gIWP60) - In this video, Jeff Fritz shows you how to add a container, ANY container, to your application.
 - [Aspire - Project Names and Constants](https://www.youtube.com/watch?v=Jt39GzYCRgo) - In this video, Jeff Fritz shows you how to customize how we name projects and reference them throughout the Aspire system.
-- [End-to-end integration testing with Aspire](https://www.youtube.com/watch?v=bPIu6PZW41Q) - This video talk how to use the testing features provided by Aspire.
-- [Latest Features of Aspire 9.4](https://www.youtube.com/watch?v=9ODsNkpyVDM) - Let's take a look at features introduced in Aspire 9.4.
+- [End-to-end integration testing with Aspire (2024)](https://www.youtube.com/watch?v=bPIu6PZW41Q) - A September 2024 walkthrough of Aspire testing features; some details may reflect older Aspire versions.
+- [.NET Aspire 9.4 features](https://www.youtube.com/watch?v=9ODsNkpyVDM) - A tour of features introduced in Aspire 9.4.
 
 ## Books
 
