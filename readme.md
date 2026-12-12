@@ -184,8 +184,10 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [ActiveMQ](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.ActiveMQ/) - An Aspire hosting integration leveraging the ActiveMQ container.
 - [Kafka](https://www.nuget.org/packages/Aspire.Hosting.Kafka/) - An Aspire hosting integration for Apache Kafka, with [client](https://www.nuget.org/packages/Aspire.Confluent.Kafka/) integration.
 - [LavinMQ](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.LavinMQ/) - An Aspire hosting integration for LavinMQ.
+- [Mosquitto](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Mosquitto/) - An Aspire hosting integration for the Mosquitto MQTT broker.
 - [NATS](https://www.nuget.org/packages/Aspire.Hosting.Nats/) - An Aspire hosting integration for the NATS container, with [client](https://www.nuget.org/packages/Aspire.NATS.Net/) integration.
 - [RabbitMQ](https://www.nuget.org/packages/Aspire.Hosting.RabbitMQ/) - An Aspire hosting integration for RabbitMQ, with [client](https://www.nuget.org/packages/Aspire.RabbitMQ.Client/) integration.
+- [Redpanda](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.RedPanda/) - An Aspire hosting integration for Redpanda, a Kafka-compatible streaming platform.
 
 ### Security & Identity
 
