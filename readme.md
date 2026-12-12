@@ -19,6 +19,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [General](#general)
 - [Integrations](#integrations)
   - [AI](#ai)
+  - [Analytics](#analytics)
   - [API & Integration Tooling](#api--integration-tooling)
   - [AWS](#aws)
   - [Azure](#azure)
@@ -63,6 +64,10 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [Ollama](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Ollama/) - An Aspire hosting integration leveraging the Ollama container with support for downloading a model on startup, with [client](https://www.nuget.org/packages/CommunityToolkit.Aspire.OllamaSharp/) integration.
 - [Aspire.OpenAI](https://www.nuget.org/packages/Aspire.OpenAI) - A client integration for OpenAI with metrics and telemetry.
 - [Open AI](https://www.nuget.org/packages/Aspire.Hosting.OpenAI) - Provides extension methods and resource definitions for a Aspire AppHost to configure OpenAI resources and models.
+
+### Analytics
+
+- [Umami](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Umami) - An Aspire hosting integration for Umami, an open-source web analytics platform.
 
 ### API & Integration Tooling
 
