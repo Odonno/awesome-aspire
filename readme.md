@@ -19,18 +19,21 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [General](#general)
 - [Integrations](#integrations)
   - [AI](#ai)
-  - [Authentication and Authorization](#authentication-and-authorization)
+  - [API & Integration Tooling](#api--integration-tooling)
   - [AWS](#aws)
   - [Azure](#azure)
   - [Caching](#caching)
+  - [Database Tooling](#database-tooling)
   - [Databases](#databases)
   - [Deployment](#deployment)
   - [Feature flags](#feature-flags)
-  - [Logging](#logging)
+  - [Infrastructure](#infrastructure)
   - [Mail](#mail)
+  - [Observability](#observability)
   - [ORM](#orm)
   - [Programming languages](#programming-languages)
   - [Queue and Messaging](#queue-and-messaging)
+  - [Security & Identity](#security--identity)
   - [Storage](#storage)
   - [Testing](#testing)
   - [Tools](#tools)
@@ -59,9 +62,12 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [Ollama](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Ollama/) - An Aspire hosting integration leveraging the Ollama container with support for downloading a model on startup, with [client](https://www.nuget.org/packages/CommunityToolkit.Aspire.OllamaSharp/) integration.
 - [Open AI](https://www.nuget.org/packages/Aspire.Hosting.OpenAI) - Provides extension methods and resource definitions for a Aspire AppHost to configure OpenAI resources and models.
 
-### Authentication and Authorization
+### API & Integration Tooling
 
-- [Keycloak](https://www.nuget.org/packages/Aspire.Hosting.Keycloak) - The Aspire Keycloak integration enables you to connect to existing Keycloak instances or create new instances, with [client](https://www.nuget.org/packages/Aspire.Keycloak.Authentication/) integration.
+- [Azure API Management](https://www.nuget.org/packages/Aspire.Hosting.Azure.ApiManagement) - Provides resource definitions for an Aspire AppHost to configure Azure API Management services, APIs, backends, policies, and products.
+- [Azure Data API Builder](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Azure.DataApiBuilder/) - A hosting integration for Azure Data API Builder.
+- [Dapr](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Dapr/) - An Aspire hosting integration for Dapr.
+- [MCP Inspector](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.McpInspector/) - An Aspire hosting integration for the Model Context Protocol Inspector.
 
 ### AWS
 
@@ -72,7 +78,6 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [Azure AI OpenAI](https://www.nuget.org/packages/Aspire.Hosting.Azure.CognitiveServices) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure OpenAI, with [client](https://www.nuget.org/packages/Aspire.Azure.AI.Extensions.OpenAI) integration.
 - [Azure AI Search](https://www.nuget.org/packages/Aspire.Hosting.Azure.Search) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure AI Search Service, with [client](https://www.nuget.org/packages/Aspire.Azure.Search.Documents) integration.
 - [Azure App Configuration](https://www.nuget.org/packages/Aspire.Hosting.Azure.AppConfiguration) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure App Configuration.
-- [Azure Application Insights](https://www.nuget.org/packages/Aspire.Hosting.Azure.ApplicationInsights) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure Application Insights.
 - [Azure Cache for Redis](https://www.nuget.org/packages/Aspire.Hosting.Azure.Redis) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure Cache for Redis.
 - [Azure CosmosDB](https://www.nuget.org/packages/Aspire.Hosting.Azure.CosmosDB) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure CosmosDB, with [client](https://www.nuget.org/packages/Aspire.Microsoft.Azure.Cosmos) integration.
 - [Azure Event Hubs](https://www.nuget.org/packages/Aspire.Hosting.Azure.EventHubs) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure Event Hubs, with [client](https://www.nuget.org/packages/Aspire.Azure.Messaging.EventHubs) integration.
@@ -94,6 +99,13 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [Redis](https://www.nuget.org/packages/Aspire.Hosting.Redis/) - An Aspire hosting integration for Redis, with [client](https://www.nuget.org/packages/Aspire.StackExchange.Redis/) integration.
 - [Valkey](https://www.nuget.org/packages/Aspire.Hosting.Valkey/) - An Aspire hosting integration for Valkey.
 
+### Database Tooling
+
+- [Adminer](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Adminer/) - An Aspire hosting integration for the Adminer database administration UI.
+- [DbGate](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.DbGate/) - An Aspire hosting integration for the DbGate database administration UI.
+- [Flyway](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Flyway/) - An Aspire hosting integration for Flyway database migrations.
+- [SQL Server Database Projects](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.SqlDatabaseProjects/) - A hosting integration for SQL Server Database Projects.
+
 ### Databases
 
 - [Apache Solr](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Solr/) - An Aspire hosting integration for Apache Solr.
@@ -114,7 +126,6 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [Redis extensions](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Redis.Extensions/) - An integration that contains some additional extensions for hosting Redis container.
 - [SQL Server](https://www.nuget.org/packages/Aspire.Hosting.SqlServer/) - An Aspire hosting integration for SQL Server, with [client](https://www.nuget.org/packages/Aspire.Microsoft.Data.SqlClient/) integration.
 - [SQL Server extensions](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.SqlServer.Extensions/) - An integration that contains some additional extensions for hosting SqlServer container.
-- [SQL Server Database Projects](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.SqlDatabaseProjects/) - A hosting integration for the SQL Databases Projects.
 - [SQLite](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Sqlite/) - An Aspire hosting integration to setup a SQLite database with optional SQLite Web as a dev UI, with [client](https://www.nuget.org/packages/CommunityToolkit.Aspire.Microsoft.Data.Sqlite/) integration.
 - [SurrealDB](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.SurrealDb/) - An Aspire hosting integration leveraging the SurrealDB container, with [client](https://www.nuget.org/packages/CommunityToolkit.Aspire.SurrealDb/) integration.
 
@@ -128,14 +139,24 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [flagd](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Flagd/) - An Aspire hosting integration for flagd, a feature flag evaluation engine that provides a ready-made, open source, OpenFeature-compliant feature flag backend system.
 - [Go Feature Flag](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.GoFeatureFlag/) - An Aspire hosting integration leveraging the GoFeatureFlag container, with [client](https://www.nuget.org/packages/CommunityToolkit.Aspire.GoFeatureFlag/) integration.
 
-### Logging
+### Infrastructure
 
-- [Seq](https://www.nuget.org/packages/Aspire.Hosting.Seq/) - An Aspire hosting integration for Seq, with [client](https://www.nuget.org/packages/Aspire.Seq/) integration.
+- [Docker](https://www.nuget.org/packages/Aspire.Hosting.Docker/) - Provides publishing extensions to Aspire for Docker Compose.
+- [Kind](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Kind/) - An Aspire hosting integration for running Kubernetes clusters in Docker.
+- [K3s](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.K3s/) - An Aspire hosting integration for lightweight Kubernetes clusters.
+- [Kubernetes](https://www.nuget.org/packages/Aspire.Hosting.Kubernetes/) - Provides publishing support for deploying Aspire applications to Kubernetes.
+- [Azure Kubernetes Service (AKS)](https://www.nuget.org/packages/Aspire.Hosting.Azure.Kubernetes/) - Provides resource definitions for configuring Azure Kubernetes Service clusters.
 
 ### Mail
 
 - [Papercut SMTP](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.PapercutSmtp) - An Aspire component leveraging Papercut SMTP container.
 - [MailPit](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.MailPit/) - An Aspire integration leveraging the MailPit container.
+
+### Observability
+
+- [Azure Application Insights](https://www.nuget.org/packages/Aspire.Hosting.Azure.ApplicationInsights) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure Application Insights.
+- [OpenTelemetry Collector](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.OpenTelemetryCollector/) - An Aspire hosting integration for the OpenTelemetry Collector.
+- [Seq](https://www.nuget.org/packages/Aspire.Hosting.Seq/) - An Aspire hosting integration for Seq, with [client](https://www.nuget.org/packages/Aspire.Seq/) integration.
 
 ### ORM
 
@@ -166,6 +187,14 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [NATS](https://www.nuget.org/packages/Aspire.Hosting.Nats/) - An Aspire hosting integration for the NATS container, with [client](https://www.nuget.org/packages/Aspire.NATS.Net/) integration.
 - [RabbitMQ](https://www.nuget.org/packages/Aspire.Hosting.RabbitMQ/) - An Aspire hosting integration for RabbitMQ, with [client](https://www.nuget.org/packages/Aspire.RabbitMQ.Client/) integration.
 
+### Security & Identity
+
+- [Bitwarden Secrets Manager](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Bitwarden.SecretManager/) - An Aspire hosting integration for Bitwarden Secrets Manager.
+- [Keycloak](https://www.nuget.org/packages/Aspire.Hosting.Keycloak) - The Aspire Keycloak integration enables you to connect to existing Keycloak instances or create new instances, with [client](https://www.nuget.org/packages/Aspire.Keycloak.Authentication/) integration.
+- [Logto](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Logto/) - An Aspire hosting integration for Logto identity and access management.
+- [Microsoft Entra ID](https://www.nuget.org/packages/Aspire.Hosting.Azure.EntraId/) - An Aspire hosting integration for configuring Microsoft Entra ID app registrations and related resources.
+- [ZITADEL](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Zitadel/) - An Aspire hosting integration for ZITADEL identity and access management.
+
 ### Storage
 
 - [MinIO](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Minio/) - An Aspire hosting integration to setup a MinIO S3 storage, with [client](https://www.nuget.org/packages/CommunityToolkit.Aspire.Minio.Client/) integration.
@@ -179,10 +208,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 
 ### Tools
 
-- [Azure Data API builder](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Azure.DataApiBuilder/) - A hosting integration for the Azure Data API builder.
-- [Dapr](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Dapr/) - An Aspire hosting integration for Dapr.
 - [DevTunnels](https://www.nuget.org/packages/Aspire.Hosting.DevTunnels/) - Provides extension methods and resource definitions for an Aspire AppHost to expose local application endpoints publicly via a secure dev tunnel.
-- [Docker](https://www.nuget.org/packages/Aspire.Hosting.Docker/) - Provides publishing extensions to Aspire for Docker Compose.
 - [ngrok](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Ngrok/) - Provides extension methods and resource definitions for an Aspire AppHost to configure a ngrok container.
 - [Orleans](https://www.nuget.org/packages/Aspire.Hosting.Orleans) - Provides extension methods and resource definitions for an Aspire AppHost to configure an Orleans cluster.
 - [YARP](https://www.nuget.org/packages/Aspire.Hosting.Yarp/) - The Aspire YARP integration enables you to create containerized YARP reverse proxy instances with programmatic configuration or external configuration files.
