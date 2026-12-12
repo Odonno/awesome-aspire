@@ -61,6 +61,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [Azure AI Inference](https://www.nuget.org/packages/Aspire.Azure.AI.Extensions.OpenAI) - A client integration for connecting to OpenAI-compatible model endpoints.
 - [GitHub Models](https://www.nuget.org/packages/Aspire.Hosting.GitHub.Models/) - The Aspire GitHub Models integration, provides access to various AI models including OpenAI's GPT models, DeepSeek, Microsoft's Phi models, and other leading AI models, all accessible through GitHub's infrastructure.
 - [Ollama](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Ollama/) - An Aspire hosting integration leveraging the Ollama container with support for downloading a model on startup, with [client](https://www.nuget.org/packages/CommunityToolkit.Aspire.OllamaSharp/) integration.
+- [Aspire.OpenAI](https://www.nuget.org/packages/Aspire.OpenAI) - A client integration for OpenAI with metrics and telemetry.
 - [Open AI](https://www.nuget.org/packages/Aspire.Hosting.OpenAI) - Provides extension methods and resource definitions for a Aspire AppHost to configure OpenAI resources and models.
 
 ### API & Integration Tooling
@@ -80,6 +81,9 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [Azure AI OpenAI](https://www.nuget.org/packages/Aspire.Hosting.Azure.CognitiveServices) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure OpenAI, with [client](https://www.nuget.org/packages/Aspire.Azure.AI.Extensions.OpenAI) integration.
 - [Azure AI Search](https://www.nuget.org/packages/Aspire.Hosting.Azure.Search) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure AI Search Service, with [client](https://www.nuget.org/packages/Aspire.Azure.Search.Documents) integration.
 - [Azure App Configuration](https://www.nuget.org/packages/Aspire.Hosting.Azure.AppConfiguration) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure App Configuration.
+- [Azure App Service](https://www.nuget.org/packages/Aspire.Hosting.Azure.AppService) - Provides resource definitions for an Aspire AppHost to configure Azure App Service.
+- [Azure Container Apps](https://www.nuget.org/packages/Aspire.Hosting.Azure.AppContainers) - Provides resource definitions for an Aspire AppHost to configure Azure Container Apps.
+- [Azure Container Registry](https://www.nuget.org/packages/Aspire.Hosting.Azure.ContainerRegistry) - Provides resource definitions for an Aspire AppHost to configure Azure Container Registry.
 - [Azure Cache for Redis](https://www.nuget.org/packages/Aspire.Hosting.Azure.Redis) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure Cache for Redis.
 - [Azure CosmosDB](https://www.nuget.org/packages/Aspire.Hosting.Azure.CosmosDB) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure CosmosDB, with [client](https://www.nuget.org/packages/Aspire.Microsoft.Azure.Cosmos) integration.
 - [Azure Event Hubs](https://www.nuget.org/packages/Aspire.Hosting.Azure.EventHubs) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure Event Hubs, with [client](https://www.nuget.org/packages/Aspire.Azure.Messaging.EventHubs) integration.
@@ -89,7 +93,9 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [Azure PostgreSQL](https://www.nuget.org/packages/Aspire.Hosting.Azure.PostgreSQL) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure Database for PostgreSQL.
 - [Azure Service Bus](https://www.nuget.org/packages/Aspire.Hosting.Azure.ServiceBus) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure Service Bus, with [client](https://www.nuget.org/packages/Aspire.Azure.Messaging.ServiceBus) integration.
 - [Azure SignalR](https://www.nuget.org/packages/Aspire.Hosting.Azure.SignalR) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure SignalR, with [client](https://www.nuget.org/packages/Microsoft.Azure.SignalR) integration.
+- [Azure SQL](https://www.nuget.org/packages/Aspire.Hosting.Azure.Sql) - Provides resource definitions for an Aspire AppHost to configure Azure SQL databases.
 - [Azure Storage](https://www.nuget.org/packages/Aspire.Hosting.Azure.Storage) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure Storage, with [blob client](https://www.nuget.org/packages/Aspire.Azure.Storage.Blobs), [queues client](https://www.nuget.org/packages/Aspire.Azure.Storage.Queues) and [tables client](https://www.nuget.org/packages/Aspire.Azure.Data.Tables) integrations.
+- [Azure Virtual Network](https://www.nuget.org/packages/Aspire.Hosting.Azure.Network) - Provides resource definitions for an Aspire AppHost to configure Azure virtual networks.
 - [Azure Web PubSub](https://www.nuget.org/packages/Aspire.Hosting.Azure.WebPubSub) - Provides extension methods and resource definitions for an Aspire AppHost to configure Azure Web PubSub, with [client](https://www.nuget.org/packages/Aspire.Azure.Messaging.WebPubSub) integration.
 - [Azure.Dapr.Redis](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Azure.Dapr.Redis/) - An extension for the Dapr hosting integration for using Dapr with Azure Redis cache.
 
@@ -143,6 +149,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 
 ### Infrastructure
 
+- [Browsers](https://www.nuget.org/packages/Aspire.Hosting.Browsers) - Browser support for Aspire hosting.
 - [Docker](https://www.nuget.org/packages/Aspire.Hosting.Docker/) - Provides publishing extensions to Aspire for Docker Compose.
 - [Floci](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Floci/) - An Aspire hosting integration for emulating AWS, Azure, and GCP services locally.
 - [Kind](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Kind/) - An Aspire hosting integration for running Kubernetes clusters in Docker.
@@ -173,12 +180,14 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 
 ### Programming languages
 
+- [.NET](https://www.nuget.org/packages/Aspire.Hosting.Dotnet) - A hosting integration for C# and .NET applications.
 - [Dart](https://www.nuget.org/packages/DebuggingMadeJoyful.Aspire.Hosting.Dart) - A hosting integration for Flutter and Dart applications.
 - [Deno](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Deno) - A hosting integration for the Deno apps.
 - [Go](https://www.nuget.org/packages/Aspire.Hosting.Go) - A hosting integration for Go applications.
 - [Java](https://www.nuget.org/packages/Aspire.Hosting.Java) - An integration for running Java code in Aspire either using the local JDK or using a container.
 - [JavaScript](https://www.nuget.org/packages/Aspire.Hosting.JavaScript) - Provides extension methods and resource definitions for an Aspire AppHost to configure JavaScript and TypeScript applications, including Node.js, Vite, Next.js, and Bun.
 - [JavaScript extensions](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.JavaScript.Extensions) - Additional extensions for running Nx, Turborepo and Vite+ monorepo applications.
+- [.NET MAUI](https://www.nuget.org/packages/Aspire.Hosting.Maui) - .NET MAUI integration for local Aspire development.
 - [Python](https://www.nuget.org/packages/Aspire.Hosting.Python) - Support of Python for Aspire.
 - [Rust](https://www.nuget.org/packages/Aspire.Hosting.Rust) - A hosting integration for Rust applications.
 
