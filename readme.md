@@ -142,6 +142,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 ### Infrastructure
 
 - [Docker](https://www.nuget.org/packages/Aspire.Hosting.Docker/) - Provides publishing extensions to Aspire for Docker Compose.
+- [Floci](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Floci/) - An Aspire hosting integration for emulating AWS, Azure, and GCP services locally.
 - [Kind](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Kind/) - An Aspire hosting integration for running Kubernetes clusters in Docker.
 - [K3s](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.K3s/) - An Aspire hosting integration for lightweight Kubernetes clusters.
 - [Kubernetes](https://www.nuget.org/packages/Aspire.Hosting.Kubernetes/) - Provides publishing support for deploying Aspire applications to Kubernetes.
