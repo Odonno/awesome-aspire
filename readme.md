@@ -188,6 +188,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [JavaScript](https://www.nuget.org/packages/Aspire.Hosting.JavaScript) - Provides extension methods and resource definitions for an Aspire AppHost to configure JavaScript and TypeScript applications, including Node.js, Vite, Next.js, and Bun.
 - [JavaScript extensions](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.JavaScript.Extensions) - Additional extensions for running Nx, Turborepo and Vite+ monorepo applications.
 - [.NET MAUI](https://www.nuget.org/packages/Aspire.Hosting.Maui) - .NET MAUI integration for local Aspire development.
+- [Perl](https://www.nuget.org/packages/CommunityToolkit.Aspire.Hosting.Perl) - A hosting integration for Perl applications.
 - [Python](https://www.nuget.org/packages/Aspire.Hosting.Python) - Support of Python for Aspire.
 - [Rust](https://www.nuget.org/packages/Aspire.Hosting.Rust) - A hosting integration for Rust applications.
 
