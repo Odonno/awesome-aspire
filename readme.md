@@ -246,6 +246,7 @@ Thanks to all [contributors](https://github.com/Odonno/awesome-aspire/graphs/con
 - [PizzaShop](https://github.com/iancooper/PizzaShop) - An example of a messaging pipeline, using Azure Service Bus and Kafka.
 - [Aspire AI Chat](https://github.com/davidfowl/aspire-ai-chat-demo) - A full-stack chat sample that combines modern technologies to deliver a ChatGPT-like experience.
 - [Url Shortener API](https://github.com/poorna-soysa/url-shortener-app) - This repository showcases a sample API built with .NET 9 that demonstrates the integration of Aspire orchestration. The application utilizes PostgreSQL as database, and Redis for caching.
+- [ZYC.Framework](https://github.com/ZiYuCai1984/ZYC.Framework) - A modular WPF desktop framework that runs an Aspire AppHost inside the app, lets modules add resources such as sidecar processes, and shows the dashboard in a tab.
 
 ## Videos
 
